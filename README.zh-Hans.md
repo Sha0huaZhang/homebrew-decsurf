@@ -19,8 +19,8 @@ brew install --cask decsurf
 brew upgrade --cask decsurf
 ```
 
-装的是 [Release](https://github.com/Sha0huaZhang/Decsurf/releases) 里的 `Decsurf-<版本>.dmg`，
-只支持 Apple Silicon、macOS 13 Ventura 及以上（由 Electron 的最低系统版本决定）。
+装的是 [Release](https://github.com/Sha0huaZhang/Decsurf/releases) 里的 `Decsurf-<版本>-arm64.dmg`（Apple Silicon）
+或 `Decsurf-<版本>-amd64.dmg`（Intel），macOS 13 Ventura 及以上（由 Electron 的最低系统版本决定）。
 
 dmg 是 ad-hoc 签名、未公证的，首次打开若被 Gatekeeper 拦下，右键 →「打开」，或：
 

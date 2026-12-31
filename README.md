@@ -20,8 +20,8 @@ Upgrade:
 brew upgrade --cask decsurf
 ```
 
-The cask installs `Decsurf-<version>.dmg` from
-[Releases](https://github.com/Sha0huaZhang/Decsurf/releases). Apple Silicon only, macOS 13 Ventura
+The cask installs `Decsurf-<version>-arm64.dmg` or `Decsurf-<version>-amd64.dmg` from
+[Releases](https://github.com/Sha0huaZhang/Decsurf/releases) depending on your Mac. macOS 13 Ventura
 or newer (Electron's minimum).
 
 The dmg is ad-hoc signed and not notarized, so Gatekeeper blocks the first launch. Either
